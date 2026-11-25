@@ -1,0 +1,58 @@
+
+@import "tailwindcss";
+
+/* CleanTech Design System */
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+
+  --color-sidebar: #061F19;
+  --color-sidebar-active: #174D3C;
+  --color-primary: #075B43;
+  --color-accent: #318F78;
+
+  --color-background: #F3F6F0;
+  --color-card: #D5DED6;
+
+  --color-text: #142C23;
+  --color-muted: #53685D;
+  --color-border: #DCE5DC;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+#root {
+  min-height: 100vh;
+}
